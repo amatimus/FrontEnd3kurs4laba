@@ -1,0 +1,5 @@
+body { font-family: "Times New Roman", serif; margin: 8px 16px; }
+.indent { margin-left: 32px; }
+#gallery img { display: block; margin-bottom: 4px; }
+#buttons { margin: 12px 0 30px; }
+#buttons button { margin-right: 4px; padding: 3px 8px; }
